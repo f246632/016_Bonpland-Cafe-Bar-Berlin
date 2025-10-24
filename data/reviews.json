@@ -1,0 +1,32 @@
+{
+  "google_rating": "4.7/5",
+  "total_reviews": "100+",
+  "platform": "Google Maps",
+  "reviews": [
+    {
+      "author": "Customer Review",
+      "rating": 5,
+      "text": "Great service and friendly staff. The café offers a varied menu perfect for breakfast, a quick bite, or just enjoying a top-quality cup of coffee.",
+      "date": "2024"
+    },
+    {
+      "author": "Specialty Coffee Enthusiast",
+      "rating": 5,
+      "text": "A cozy, charming venue to enjoy both AM and PM. The specialty coffee from Field is excellent, and the homemade cheesecake is clearly made with love.",
+      "date": "2024"
+    },
+    {
+      "author": "Brunch Lover",
+      "rating": 5,
+      "text": "Weekend brunch is fantastic! The green shakshuka and seasonal specials are delicious. Love the combination of great coffee during the day and natural wines in the evening.",
+      "date": "2024"
+    }
+  ],
+  "highlights": [
+    "Specialty coffee from Field",
+    "Homemade pastries and cheesecake",
+    "Natural wines and tapas",
+    "Live jazz performances",
+    "Cozy Argentinian atmosphere"
+  ]
+}
